@@ -1,0 +1,40 @@
+name: Update PRS Match Schedule
+
+on:
+  schedule:
+    # Daily at 11:00 UTC (6:00 AM EST / 7:00 AM EDT)
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest PRS upcoming matches
+        run: python3 update_prs_schedule.py --output prs_schedule.json
+
+      - name: Commit updated schedule if changed
+        run: |
+          if git diff --quiet prs_schedule.json; then
+            echo "Schedule unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prs_schedule.json
+          COUNT=$(python3 -c 'import json; print(len(json.load(open("prs_schedule.json"))["matches"]))')
+          git commit -m "Update PRS match schedule ($COUNT upcoming matches)"
+          git push origin HEAD:main
