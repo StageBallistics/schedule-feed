@@ -193,6 +193,7 @@ def scrape_all_matches() -> list[dict[str, Any]]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Update prs_schedule.json from PRS public API.")
     parser.add_argument("--force", action="store_true", help="Write even if the matches list did not change.")
+    parser.add_argument("--output", help="Output JSON path (defaults to schedule/prs_schedule.json).")
     parser.add_argument(
         "--sync-assets",
         action="store_true",
@@ -201,7 +202,7 @@ def main() -> int:
     args = parser.parse_args()
 
     repo_root = pathlib.Path(__file__).resolve().parent.parent
-    out_path = repo_root / "schedule" / "prs_schedule.json"
+    out_path = pathlib.Path(args.output).resolve() if args.output else (repo_root / "schedule" / "prs_schedule.json")
     asset_path = repo_root / "app" / "src" / "main" / "assets" / "prs_schedule.json"
 
     matches = scrape_all_matches()
