@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-22T11:29:11Z",
+  "updatedAtUtc": "2026-12-23T11:32:01Z",
   "source": "precisionrifleseries.com",
   "matches": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "id": "prs-11840",
-      "name": "Freestone PRS Regional",
+      "name": "Freestone PRS Regional Qualifier",
       "startDate": "2027-01-02",
       "endDate": "2027-01-02",
       "region": "Central",
@@ -184,6 +184,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11000"
     },
     {
+      "id": "prs-12348",
+      "name": "STX PRECISION - JANUARY QUALIFIER",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "5892 US-83 S",
+      "cityState": "UVALDE, TX",
+      "url": "https://www.impactscoring.net/match/view?id=12348"
+    },
+    {
       "id": "prs-11270",
       "name": "Twisted Barrel Precision PRS January Regional Match",
       "startDate": "2027-01-09",
@@ -230,6 +242,18 @@
       "location": "251 County 564 Rd",
       "cityState": "Milton-Freewater, OR",
       "url": "https://www.impactscoring.net/match/view?id=12150"
+    },
+    {
+      "id": "prs-12354",
+      "name": "Jan. 2027  PRS22 monthly",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "region": "Northwest",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "7990 Bennett rd",
+      "cityState": "Nampa, ID",
+      "url": "https://www.impactscoring.net/match/view?id=12354"
     },
     {
       "id": "prs-12217",
@@ -856,6 +880,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12146"
     },
     {
+      "id": "prs-12355",
+      "name": "Feb 2027 PRS22 monthly match",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "region": "Northwest",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "7990 E Bennett rd",
+      "cityState": "Nampa, ID",
+      "url": "https://www.impactscoring.net/match/view?id=12355"
+    },
+    {
       "id": "prs-12218",
       "name": "Snake River regional Jerome",
       "startDate": "2027-02-13",
@@ -998,6 +1034,18 @@
       "location": "36.499891, -96.743267",
       "cityState": "Ralston, OK",
       "url": "https://www.impactscoring.net/match/view?id=11397"
+    },
+    {
+      "id": "prs-12349",
+      "name": "STX PRECISION - FEBRUARY",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "5892 US-83 S",
+      "cityState": "UVALDE, TX",
+      "url": "https://www.impactscoring.net/match/view?id=12349"
     },
     {
       "id": "prs-11799",
@@ -1252,18 +1300,6 @@
       "url": "https://www.impactscoring.net/match/view?id=10872"
     },
     {
-      "id": "prs-11841",
-      "name": "Freestone PRS Regional",
-      "startDate": "2027-03-06",
-      "endDate": "2027-03-06",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "147 Pr 994",
-      "cityState": "Wortham, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11841"
-    },
-    {
       "id": "prs-11002",
       "name": "Recon PRS Rimfire 03/06/27",
       "startDate": "2027-03-06",
@@ -1396,6 +1432,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11922"
     },
     {
+      "id": "prs-11841",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11841"
+    },
+    {
       "id": "prs-11867",
       "name": "Gravestone PRS Rimfire Match - March 13, 2027",
       "startDate": "2027-03-13",
@@ -1418,6 +1466,18 @@
       "location": "6205 Harper Road",
       "cityState": "Little Rock, AR",
       "url": "https://www.impactscoring.net/match/view?id=11272"
+    },
+    {
+      "id": "prs-12356",
+      "name": "March PRS22 monthly match in Nampa",
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "region": "Northwest",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "7990 E Bennett rd",
+      "cityState": "Nampa, ID",
+      "url": "https://www.impactscoring.net/match/view?id=12356"
     },
     {
       "id": "prs-12219",
@@ -2092,6 +2152,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11570"
     },
     {
+      "id": "prs-12357",
+      "name": "April 2027 PRS22 monthly match in Nampa Idaho",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "region": "Northwest",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "7990 E Bennett rd",
+      "cityState": "Nampa, ID",
+      "url": "https://www.impactscoring.net/match/view?id=12357"
+    },
+    {
       "id": "prs-12151",
       "name": "Black Hammer Rimfire Apr - 10 - 27",
       "startDate": "2027-04-10",
@@ -2572,18 +2644,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11851"
     },
     {
-      "id": "prs-11842",
-      "name": "Freestone PRS Regional",
-      "startDate": "2027-05-01",
-      "endDate": "2027-05-01",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "147 Pr 994",
-      "cityState": "Wortham, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11842"
-    },
-    {
       "id": "prs-11245",
       "name": "Twisted Barrel Precision PRS May 2027 Rimfire Match",
       "startDate": "2027-05-01",
@@ -2750,6 +2810,18 @@
       "location": "20994 oswalt road",
       "cityState": "overbrook, OK",
       "url": "https://www.impactscoring.net/match/view?id=11923"
+    },
+    {
+      "id": "prs-11842",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11842"
     },
     {
       "id": "prs-11868",
@@ -3400,18 +3472,6 @@
       "url": "https://www.impactscoring.net/match/view?id=10463"
     },
     {
-      "id": "prs-11843",
-      "name": "Freestone PRS Regional",
-      "startDate": "2027-06-05",
-      "endDate": "2027-06-05",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "147 Pr 994",
-      "cityState": "Wortham, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11843"
-    },
-    {
       "id": "prs-11246",
       "name": "Twisted Barrel Precision PRS June 2027 Rimfire Match",
       "startDate": "2027-06-05",
@@ -3578,6 +3638,18 @@
       "location": "10965 N 2290 Rd",
       "cityState": "Clinton, OK",
       "url": "https://www.impactscoring.net/match/view?id=11115"
+    },
+    {
+      "id": "prs-11843",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-06-12",
+      "endDate": "2027-06-12",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11843"
     },
     {
       "id": "prs-11869",
@@ -4684,18 +4756,6 @@
       "url": "https://www.impactscoring.net/match/view?id=12324"
     },
     {
-      "id": "prs-11844",
-      "name": "Freestone PRS Regional",
-      "startDate": "2027-08-07",
-      "endDate": "2027-08-07",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "147 Pr 994",
-      "cityState": "Wortham, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11844"
-    },
-    {
       "id": "prs-11248",
       "name": "Twisted Barrel Precision PRS August 2027 Rimfire Match",
       "startDate": "2027-08-07",
@@ -4862,6 +4922,18 @@
       "location": "10965 N 2290 Rd",
       "cityState": "Clinton, OK",
       "url": "https://www.impactscoring.net/match/view?id=11116"
+    },
+    {
+      "id": "prs-11844",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-08-14",
+      "endDate": "2027-08-14",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11844"
     },
     {
       "id": "prs-11871",
@@ -5320,18 +5392,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11853"
     },
     {
-      "id": "prs-11845",
-      "name": "Freestone PRS Regional",
-      "startDate": "2027-09-04",
-      "endDate": "2027-09-04",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "147 Pr 994",
-      "cityState": "Wortham, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11845"
-    },
-    {
       "id": "prs-11249",
       "name": "Twisted Barrel Precision PRS September 2027 Rimfire Match",
       "startDate": "2027-09-04",
@@ -5450,6 +5510,18 @@
       "location": "20994 oswalt rd",
       "cityState": "overbrook, OK",
       "url": "https://www.impactscoring.net/match/view?id=11925"
+    },
+    {
+      "id": "prs-11845",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-09-11",
+      "endDate": "2027-09-11",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11845"
     },
     {
       "id": "prs-11872",
@@ -5753,7 +5825,7 @@
     },
     {
       "id": "prs-11846",
-      "name": "Freestone PRS Regional",
+      "name": "Freestone PRS Central Region Finale",
       "startDate": "2027-10-02",
       "endDate": "2027-10-02",
       "region": "Central",
@@ -6208,18 +6280,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11306"
     },
     {
-      "id": "prs-11847",
-      "name": "Freestone PRS Regional",
-      "startDate": "2027-12-04",
-      "endDate": "2027-12-04",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "147 Pr 994",
-      "cityState": "Wortham, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11847"
-    },
-    {
       "id": "prs-10650",
       "name": "MMSR DEC 2027 FINALE",
       "startDate": "2027-12-04",
@@ -6242,6 +6302,18 @@
       "location": "10965 N 2290 Rd",
       "cityState": "Clinton, OK",
       "url": "https://www.impactscoring.net/match/view?id=11118"
+    },
+    {
+      "id": "prs-11847",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-12-11",
+      "endDate": "2027-12-11",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11847"
     },
     {
       "id": "prs-11875",
