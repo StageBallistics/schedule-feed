@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-23T11:32:01Z",
+  "updatedAtUtc": "2026-12-24T11:35:54Z",
   "source": "precisionrifleseries.com",
   "matches": [
     {
@@ -506,6 +506,18 @@
       "location": "1610 Co Rd 115",
       "cityState": "Burnet, TX",
       "url": "https://www.impactscoring.net/match/view?id=11889"
+    },
+    {
+      "id": "prs-12392",
+      "name": "Cheyenne Precision Rifle Hoedown 1-23 -2027 (2027 Season for WPR and PRS)",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "region": "Rocky Mtn North",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "1531 Otto Road Shooting Range",
+      "cityState": "Cheyenne, WY",
+      "url": "https://www.impactscoring.net/match/view?id=12392"
     },
     {
       "id": "prs-11676",
@@ -1756,6 +1768,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11252"
     },
     {
+      "id": "prs-12370",
+      "name": "WAR Rifles North East Regional PRS Match 1",
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12370"
+    },
+    {
       "id": "prs-12016",
       "name": "Coal Tipple Range PRS Rimfire 3/21/27",
       "startDate": "2027-03-21",
@@ -1828,6 +1852,18 @@
       "url": "https://www.impactscoring.net/match/view?id=10681"
     },
     {
+      "id": "prs-12393",
+      "name": "Cheyenne Precision Rifle Hoedown 3-27 -2027 (2027 Season for WPR and PRS)",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "region": "Rocky Mtn North",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "1531 Otto Road Shooting Range",
+      "cityState": "Cheyenne, WY",
+      "url": "https://www.impactscoring.net/match/view?id=12393"
+    },
+    {
       "id": "prs-11183",
       "name": "Central Utah Precision Rifle",
       "startDate": "2027-03-27",
@@ -1850,6 +1886,18 @@
       "location": "30 Elk Ridge Rd.",
       "cityState": "Mount Pleasant, TN",
       "url": "https://www.impactscoring.net/match/view?id=11878"
+    },
+    {
+      "id": "prs-12390",
+      "name": "NFA Precision Rifle -March 2027",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "region": "Southwest",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "21555 Pyramid",
+      "cityState": "Reno, NV",
+      "url": "https://www.impactscoring.net/match/view?id=12390"
     },
     {
       "id": "prs-10970",
@@ -2416,6 +2464,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12111"
     },
     {
+      "id": "prs-12371",
+      "name": "WAR Rifles North East Regional PRS Match 2",
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12371"
+    },
+    {
       "id": "prs-10945",
       "name": "NCPPRC Apr 18th Rimfire - PRS Southwest Region",
       "startDate": "2027-04-18",
@@ -2596,6 +2656,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12002"
     },
     {
+      "id": "prs-12394",
+      "name": "Cheyenne Precision Rifle Hoedown 4-24 -2027 (2027 Season for WPR and PRS)",
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "region": "Rocky Mtn North",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "1531 Otto Road Shooting Range",
+      "cityState": "Cheyenne, WY",
+      "url": "https://www.impactscoring.net/match/view?id=12394"
+    },
+    {
       "id": "prs-12022",
       "name": "April Palo Alto Rimfire Series (PARS)",
       "startDate": "2027-04-25",
@@ -2657,7 +2729,7 @@
     },
     {
       "id": "prs-11360",
-      "name": "Walker County Precision (WCP) PRS Centerfire Match (May 1)",
+      "name": "Walker County Precision (WCP) PRS Qualifier Centerfire Match (May 1)",
       "startDate": "2027-05-01",
       "endDate": "2027-05-01",
       "region": "Central",
@@ -3124,6 +3196,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11573"
     },
     {
+      "id": "prs-12372",
+      "name": "WAR Rifles North East Regional PRS Match 3",
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12372"
+    },
+    {
       "id": "prs-12039",
       "name": "MPA-GA May PRS Rimfire Match",
       "startDate": "2027-05-16",
@@ -3254,6 +3338,18 @@
       "location": "1 Dewin Rd.",
       "cityState": "Chatham, NH",
       "url": "https://www.impactscoring.net/match/view?id=11632"
+    },
+    {
+      "id": "prs-12395",
+      "name": "Cheyenne Precision Rifle Hoedown 5-22 -2027 (2027 Season for WPR and PRS)",
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "region": "Rocky Mtn North",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "1531 Otto Road Shooting Range",
+      "cityState": "Cheyenne, WY",
+      "url": "https://www.impactscoring.net/match/view?id=12395"
     },
     {
       "id": "prs-11185",
@@ -4108,6 +4204,30 @@
       "url": "https://www.impactscoring.net/match/view?id=10973"
     },
     {
+      "id": "prs-12373",
+      "name": "WAR Rifles North East Regional PRS Match 4",
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12373"
+    },
+    {
+      "id": "prs-12396",
+      "name": "Cheyenne Precision Rifle Hoedown 6-26 -2027 (2027 Season for WPR and PRS)",
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "region": "Rocky Mtn North",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "1531 Otto Road Shooting Range",
+      "cityState": "Cheyenne, WY",
+      "url": "https://www.impactscoring.net/match/view?id=12396"
+    },
+    {
       "id": "prs-12024",
       "name": "June Palo Alto Rimfire Series (PARS)",
       "startDate": "2027-06-27",
@@ -4672,6 +4792,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11610"
     },
     {
+      "id": "prs-12374",
+      "name": "WAR Rifles North East Regional PRS Match 5",
+      "startDate": "2027-07-25",
+      "endDate": "2027-07-25",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12374"
+    },
+    {
       "id": "prs-12025",
       "name": "July Palo Alto Rimfire Series (PARS)",
       "startDate": "2027-07-25",
@@ -5174,6 +5306,18 @@
       "location": "85 Chicopee st",
       "cityState": "Granby, MA",
       "url": "https://www.impactscoring.net/match/view?id=11650"
+    },
+    {
+      "id": "prs-12375",
+      "name": "WAR Rifles North East Regional PRS Match 6",
+      "startDate": "2027-08-22",
+      "endDate": "2027-08-22",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12375"
     },
     {
       "id": "prs-12026",
@@ -5704,6 +5848,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11552"
     },
     {
+      "id": "prs-12376",
+      "name": "WAR Rifles North East Regional PRS Match 7",
+      "startDate": "2027-09-19",
+      "endDate": "2027-09-19",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12376"
+    },
+    {
       "id": "prs-10952",
       "name": "NCPPRC Sep 19th Centerfire- PRS Southwest Region",
       "startDate": "2027-09-19",
@@ -5762,6 +5918,18 @@
       "location": "4550 N. Kenansville rd",
       "cityState": "St Cloud, FL",
       "url": "https://www.impactscoring.net/match/view?id=11758"
+    },
+    {
+      "id": "prs-12391",
+      "name": "NFA Precision Rifle -May 2027",
+      "startDate": "2027-09-25",
+      "endDate": "2027-09-25",
+      "region": "Southwest",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "21555 Pyramid",
+      "cityState": "Reno, NV",
+      "url": "https://www.impactscoring.net/match/view?id=12391"
     },
     {
       "id": "prs-11897",
@@ -6026,6 +6194,18 @@
       "location": "5201 Cougar Rd",
       "cityState": "Lipan, TX",
       "url": "https://www.impactscoring.net/match/view?id=11835"
+    },
+    {
+      "id": "prs-12377",
+      "name": "WAR Rifles North East Regional PRS Match 8",
+      "startDate": "2027-10-16",
+      "endDate": "2027-10-16",
+      "region": "Northeast",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Tremont, Pa         40°39'46.8\"N 76°23'19.0\"W",
+      "cityState": "Tremont, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12377"
     },
     {
       "id": "prs-11715",
