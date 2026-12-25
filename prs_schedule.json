@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-24T11:35:54Z",
+  "updatedAtUtc": "2026-12-25T11:29:59Z",
   "source": "precisionrifleseries.com",
   "matches": [
     {
@@ -592,6 +592,18 @@
       "url": "https://www.impactscoring.net/match/view?id=10873"
     },
     {
+      "id": "prs-12416",
+      "name": "LEEK PRS Rimfire 2027 Match 1",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "497 PA-244",
+      "cityState": "Oswayo, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12416"
+    },
+    {
       "id": "prs-11686",
       "name": "MPA-GA January PRS  Regional Match",
       "startDate": "2027-01-30",
@@ -842,6 +854,18 @@
       "location": "2511 US Hwy 380",
       "cityState": "Brownfield, TX",
       "url": "https://www.impactscoring.net/match/view?id=12166"
+    },
+    {
+      "id": "prs-12409",
+      "name": "Freestone PRS Regional Qualifier",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=12409"
     },
     {
       "id": "prs-11865",
@@ -1226,6 +1250,18 @@
       "location": "gun club rd",
       "cityState": "Two Harbors, MN",
       "url": "https://www.impactscoring.net/match/view?id=12145"
+    },
+    {
+      "id": "prs-12418",
+      "name": "2027 PRS Rimfire match #4 @ STP",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1438 Terbury Rd",
+      "cityState": "Alfred Station, NY",
+      "url": "https://www.impactscoring.net/match/view?id=12418"
     },
     {
       "id": "prs-11975",
@@ -1708,6 +1744,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11281"
     },
     {
+      "id": "prs-12398",
+      "name": "2027 B&T Ind. LLC Box Canyon Showdown: Suppressors Only!",
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-21",
+      "region": "Pro Series",
+      "series": "Centerfire",
+      "tier": "Pro",
+      "location": "7716 SW Hwy 160",
+      "cityState": "Medicine Lodge, KS",
+      "url": "https://www.impactscoring.net/match/view?id=12398"
+    },
+    {
       "id": "prs-12075",
       "name": "2027 Magnolia Madness",
       "startDate": "2027-03-20",
@@ -1718,18 +1766,6 @@
       "location": "895 Greenwood Chapel Road",
       "cityState": "Carthage, MS",
       "url": "https://www.impactscoring.net/match/view?id=12075"
-    },
-    {
-      "id": "prs-11915",
-      "name": "2027 B&T Ind. LLC Box Canyon Showdown: Suppressors Only!",
-      "startDate": "2027-03-20",
-      "endDate": "2027-03-22",
-      "region": "Pro Series",
-      "series": "Centerfire",
-      "tier": "Pro",
-      "location": "7716 SW Hwy 160",
-      "cityState": "Medicine Lodge, KS",
-      "url": "https://www.impactscoring.net/match/view?id=11915"
     },
     {
       "id": "prs-12329",
@@ -1850,6 +1886,18 @@
       "location": "SW 150th Ave",
       "cityState": "Macksville, KS",
       "url": "https://www.impactscoring.net/match/view?id=10681"
+    },
+    {
+      "id": "prs-12417",
+      "name": "LEEK PRS Rimfire 2027 Match 2",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "497 PA-244",
+      "cityState": "Oswayo, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12417"
     },
     {
       "id": "prs-12393",
@@ -2416,6 +2464,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11724"
     },
     {
+      "id": "prs-12419",
+      "name": "2027 PRS Rimfire match #5 @ STP",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1438 Terbury Rd",
+      "cityState": "Alfred Station, NY",
+      "url": "https://www.impactscoring.net/match/view?id=12419"
+    },
+    {
       "id": "prs-11996",
       "name": "ICBGC - PRS Rimfire 2027",
       "startDate": "2027-04-17",
@@ -2726,18 +2786,6 @@
       "location": "6205 Harper Rd",
       "cityState": "Little Rock, AR",
       "url": "https://www.impactscoring.net/match/view?id=11245"
-    },
-    {
-      "id": "prs-11360",
-      "name": "Walker County Precision (WCP) PRS Qualifier Centerfire Match (May 1)",
-      "startDate": "2027-05-01",
-      "endDate": "2027-05-01",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "54 Scales Ranch Rd",
-      "cityState": "Huntsville, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11360"
     },
     {
       "id": "prs-10643",
@@ -3086,6 +3134,18 @@
       "location": "104 Haines rd",
       "cityState": "Catskill, NY",
       "url": "https://www.impactscoring.net/match/view?id=11572"
+    },
+    {
+      "id": "prs-12420",
+      "name": "2027 PRS Rimfire match #6 @ STP",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1438 Terbury Rd",
+      "cityState": "Alfred Station, NY",
+      "url": "https://www.impactscoring.net/match/view?id=12420"
     },
     {
       "id": "prs-10634",
@@ -3820,6 +3880,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11652"
     },
     {
+      "id": "prs-12421",
+      "name": "2027 PRS Rimfire match #7 @ STP",
+      "startDate": "2027-06-12",
+      "endDate": "2027-06-12",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1438 Terbury Rd",
+      "cityState": "Alfred Station, NY",
+      "url": "https://www.impactscoring.net/match/view?id=12421"
+    },
+    {
       "id": "prs-12222",
       "name": "Snake River June Qualifier Jerome",
       "startDate": "2027-06-12",
@@ -4360,6 +4432,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11924"
     },
     {
+      "id": "prs-12410",
+      "name": "Freestone PRS Regional",
+      "startDate": "2027-07-10",
+      "endDate": "2027-07-10",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "147 Pr 994",
+      "cityState": "Wortham, TX",
+      "url": "https://www.impactscoring.net/match/view?id=12410"
+    },
+    {
       "id": "prs-11870",
       "name": "Gravestone PRS Rimfire Match - July 10, 2027",
       "startDate": "2027-07-10",
@@ -4730,6 +4814,18 @@
       "location": "19535 COUNTY ROAD B",
       "cityState": "HOUSTON, MO",
       "url": "https://www.impactscoring.net/match/view?id=10692"
+    },
+    {
+      "id": "prs-12422",
+      "name": "2027 PRS Rimfire match #8 @ STP",
+      "startDate": "2027-07-24",
+      "endDate": "2027-07-24",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1438 Terbury Rd",
+      "cityState": "Alfred Station, NY",
+      "url": "https://www.impactscoring.net/match/view?id=12422"
     },
     {
       "id": "prs-11756",
@@ -5222,6 +5318,18 @@
       "location": "10604 40th Street",
       "cityState": "Princeton, MN",
       "url": "https://www.impactscoring.net/match/view?id=11173"
+    },
+    {
+      "id": "prs-12423",
+      "name": "2027 PRS Rimfire match #9 @ STP",
+      "startDate": "2027-08-21",
+      "endDate": "2027-08-21",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1438 Terbury Rd",
+      "cityState": "Alfred Station, NY",
+      "url": "https://www.impactscoring.net/match/view?id=12423"
     },
     {
       "id": "prs-11998",
