@@ -1,20 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-25T11:29:59Z",
+  "updatedAtUtc": "2026-12-27T11:28:49Z",
   "source": "precisionrifleseries.com",
   "matches": [
-    {
-      "id": "prs-10871",
-      "name": "Cheyenne Precision Rifle Hoedown 12-26-2026 - (2027 Season for WPR and PRS)",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "region": "Rocky Mtn North",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "1531 Otto Road Shooting Range",
-      "cityState": "Cheyenne, WY",
-      "url": "https://www.impactscoring.net/match/view?id=10871"
-    },
     {
       "id": "prs-11325",
       "name": "Rio Salado PRS Rimfire Dec 27 2026",
@@ -26,6 +14,18 @@
       "location": "3960 N Usery Pass Rd, High Power Rifle Range",
       "cityState": "Mesa, AZ",
       "url": "https://www.impactscoring.net/match/view?id=11325"
+    },
+    {
+      "id": "prs-12435",
+      "name": "Rio Salado PRS Rimfire Dec 27 2026",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "region": "Southwest",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "3960 N Usery Pass Road",
+      "cityState": "Mesa, AZ",
+      "url": "https://www.impactscoring.net/match/view?id=12435"
     },
     {
       "id": "prs-11840",
@@ -650,6 +650,18 @@
       "location": "85 Chicopee st",
       "cityState": "Granby, MA",
       "url": "https://www.impactscoring.net/match/view?id=11461"
+    },
+    {
+      "id": "prs-12438",
+      "name": "Rosedale Precision Rimfire - JAN-2027",
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "51 Rosedale Road",
+      "cityState": "Cheswick, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12438"
     },
     {
       "id": "prs-11182",
@@ -1324,6 +1336,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11943"
     },
     {
+      "id": "prs-12439",
+      "name": "Rosedale Precision Rimfire - FEB-2027",
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "51 Rosedale Road",
+      "cityState": "Cheswick, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12439"
+    },
+    {
       "id": "prs-12020",
       "name": "February Palo Alto Rimfire Series (PARS)",
       "startDate": "2027-02-28",
@@ -1802,6 +1826,18 @@
       "location": "3299 Eble Road",
       "cityState": "Newburgh, IN",
       "url": "https://www.impactscoring.net/match/view?id=11252"
+    },
+    {
+      "id": "prs-12440",
+      "name": "Rosedale Precision Rimfire - MARCH-2027",
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "51 Rosedale Road",
+      "cityState": "Cheswick, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12440"
     },
     {
       "id": "prs-12370",
@@ -3604,6 +3640,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12004"
     },
     {
+      "id": "prs-12441",
+      "name": "Rosedale Precision Rimfire - MAY-2027-QUALIFIER",
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "51 Rosedale Road",
+      "cityState": "Cheswick, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12441"
+    },
+    {
       "id": "prs-10933",
       "name": "Diablo Practical Precision PRS22 May Match",
       "startDate": "2027-05-30",
@@ -3614,6 +3662,18 @@
       "location": "4700 Evora Road, Multi-Purpose Range (MPR)",
       "cityState": "Concord, CA",
       "url": "https://www.impactscoring.net/match/view?id=10933"
+    },
+    {
+      "id": "prs-12442",
+      "name": "Rosedale Precision Rimfire - MAY-2027 - QUALIFIER",
+      "startDate": "2027-05-31",
+      "endDate": "2027-05-31",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "51 Rosedale Road",
+      "cityState": "Cheswick, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12442"
     },
     {
       "id": "prs-10463",
@@ -4274,6 +4334,18 @@
       "location": "209 SWCR 3020",
       "cityState": "Purdon, TX",
       "url": "https://www.impactscoring.net/match/view?id=10973"
+    },
+    {
+      "id": "prs-12443",
+      "name": "Rosedale Precision Rimfire - JUNE-2027",
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "51 Rosedale Road",
+      "cityState": "Cheswick, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12443"
     },
     {
       "id": "prs-12373",
@@ -4948,18 +5020,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11544"
     },
     {
-      "id": "prs-12089",
-      "name": "Iowa Precision Rifle Match (IPRM) - Aug 2027",
-      "startDate": "2027-08-01",
-      "endDate": "2027-08-01",
-      "region": "Midwest",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "Sureshot Range and Guns, 1777 55th St",
-      "cityState": "Mt Auburn, IA",
-      "url": "https://www.impactscoring.net/match/view?id=12089"
-    },
-    {
       "id": "prs-12117",
       "name": "MDPRS 2027 Match 8 - NHRPC",
       "startDate": "2027-08-01",
@@ -5102,6 +5162,18 @@
       "location": "1924 NW 325 rd",
       "cityState": "Pleasant Hill, MO",
       "url": "https://www.impactscoring.net/match/view?id=11649"
+    },
+    {
+      "id": "prs-12089",
+      "name": "Iowa Precision Rifle Match (IPRM) - Aug 2027",
+      "startDate": "2027-08-08",
+      "endDate": "2027-08-08",
+      "region": "Midwest",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "Sureshot Range and Guns, 1777 55th St",
+      "cityState": "Mt Auburn, IA",
+      "url": "https://www.impactscoring.net/match/view?id=12089"
     },
     {
       "id": "prs-11613",
