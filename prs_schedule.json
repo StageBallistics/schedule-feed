@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-28T11:38:30Z",
+  "updatedAtUtc": "2026-12-29T11:37:33Z",
   "source": "precisionrifleseries.com",
   "matches": [
     {
@@ -244,6 +244,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12217"
     },
     {
+      "id": "prs-12174",
+      "name": "CRC Centerfire PRS Match",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "region": "Rocky Mtn South",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "76099 E. 96th Avenue",
+      "cityState": "Byers, CO",
+      "url": "https://www.impactscoring.net/match/view?id=12174"
+    },
+    {
       "id": "prs-11659",
       "name": "Bayou Rows Precision Winter Meltdown",
       "startDate": "2027-01-09",
@@ -292,18 +304,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11926"
     },
     {
-      "id": "prs-12174",
-      "name": "CRC Centerfire PRS Match",
-      "startDate": "2027-01-09",
-      "endDate": "2027-01-10",
-      "region": "Rocky Mtn South",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "76099 E. 96th Avenue",
-      "cityState": "Byers, CO",
-      "url": "https://www.impactscoring.net/match/view?id=12174"
-    },
-    {
       "id": "prs-11979",
       "name": "January 10 ( Sunday) Aromas PRS rimfire match Regional Qualifier",
       "startDate": "2027-01-10",
@@ -314,6 +314,18 @@
       "location": "275 dunbarton rd",
       "cityState": "Aromas, CA",
       "url": "https://www.impactscoring.net/match/view?id=11979"
+    },
+    {
+      "id": "prs-12459",
+      "name": "Rock Bottom Rifle Range First PRS Rimfire Match",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "region": "Atlantic Coast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "1300 Brookstone Road",
+      "cityState": "Luray, VA",
+      "url": "https://www.impactscoring.net/match/view?id=12459"
     },
     {
       "id": "prs-11119",
@@ -496,18 +508,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11889"
     },
     {
-      "id": "prs-12392",
-      "name": "Cheyenne Precision Rifle Hoedown 1-23 -2027 (2027 Season for WPR and PRS)",
-      "startDate": "2027-01-23",
-      "endDate": "2027-01-23",
-      "region": "Rocky Mtn North",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "1531 Otto Road Shooting Range",
-      "cityState": "Cheyenne, WY",
-      "url": "https://www.impactscoring.net/match/view?id=12392"
-    },
-    {
       "id": "prs-11676",
       "name": "Parabellum SW PRS regional 01/23/2027",
       "startDate": "2027-01-23",
@@ -530,6 +530,18 @@
       "location": "209 SW County Road 3020",
       "cityState": "Purdon, TX",
       "url": "https://www.impactscoring.net/match/view?id=10968"
+    },
+    {
+      "id": "prs-12392",
+      "name": "Cheyenne Precision Rifle Hoedown 1-24 -2027 SUNDAY (2027 Season for WPR and PRS)",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "region": "Rocky Mtn North",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "1531 Otto Road Shooting Range",
+      "cityState": "Cheyenne, WY",
+      "url": "https://www.impactscoring.net/match/view?id=12392"
     },
     {
       "id": "prs-11812",
@@ -1961,13 +1973,13 @@
     },
     {
       "id": "prs-12390",
-      "name": "NFA Precision Rifle -March 2027",
+      "name": "NFA Reno Precision Rifle -March 2027",
       "startDate": "2027-03-27",
       "endDate": "2027-03-27",
       "region": "Southwest",
       "series": "Centerfire",
       "tier": "Regional",
-      "location": "21555 Pyramid",
+      "location": "21555 Pyramid Way",
       "cityState": "Reno, NV",
       "url": "https://www.impactscoring.net/match/view?id=12390"
     },
@@ -2258,6 +2270,18 @@
       "location": "6205 Harper Road",
       "cityState": "Little Rock, AR",
       "url": "https://www.impactscoring.net/match/view?id=11273"
+    },
+    {
+      "id": "prs-12461",
+      "name": "Holton PRS Rimfire Spring Opener!",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "region": "Great Lakes",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "6201 East Crystal Lake Road",
+      "cityState": "Holton, MI",
+      "url": "https://www.impactscoring.net/match/view?id=12461"
     },
     {
       "id": "prs-11570",
@@ -2810,6 +2834,18 @@
       "location": "6205 Harper Rd",
       "cityState": "Little Rock, AR",
       "url": "https://www.impactscoring.net/match/view?id=11245"
+    },
+    {
+      "id": "prs-12462",
+      "name": "Holton PRS Rimfire 2027 QUALIFIER!",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "region": "Great Lakes",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "6201 East Crystal Lake Road",
+      "cityState": "Holton, MI",
+      "url": "https://www.impactscoring.net/match/view?id=12462"
     },
     {
       "id": "prs-10643",
@@ -4648,6 +4684,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11832"
     },
     {
+      "id": "prs-12464",
+      "name": "Holton PRS Rimfire July Double Header!",
+      "startDate": "2027-07-17",
+      "endDate": "2027-07-17",
+      "region": "Great Lakes",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "6201 East Crystal Lake Road",
+      "cityState": "Holton, MI",
+      "url": "https://www.impactscoring.net/match/view?id=12464"
+    },
+    {
       "id": "prs-10705",
       "name": "GAP Summer PRS/MOST Centerfire",
       "startDate": "2027-07-17",
@@ -5222,6 +5270,18 @@
       "location": "5201 Cougar Rd",
       "cityState": "Lipan, TX",
       "url": "https://www.impactscoring.net/match/view?id=11871"
+    },
+    {
+      "id": "prs-12465",
+      "name": "Holton PRS Rimfire 2028 QUALIFIER!",
+      "startDate": "2027-08-14",
+      "endDate": "2027-08-14",
+      "region": "Great Lakes",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "6201 East Crystal Lake Road",
+      "cityState": "Holton, MI",
+      "url": "https://www.impactscoring.net/match/view?id=12465"
     },
     {
       "id": "prs-11653",
@@ -6077,7 +6137,7 @@
     },
     {
       "id": "prs-12391",
-      "name": "NFA Precision Rifle -May 2027",
+      "name": "NFA Reno Precision Rifle September 2027",
       "startDate": "2027-09-25",
       "endDate": "2027-09-25",
       "region": "Southwest",
@@ -6400,6 +6460,18 @@
       "url": "https://www.impactscoring.net/match/view?id=11051"
     },
     {
+      "id": "prs-12463",
+      "name": "NFA Reno Precision Rifle -October 2027",
+      "startDate": "2027-10-23",
+      "endDate": "2027-10-23",
+      "region": "Southwest",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "21555 Pyramid Way",
+      "cityState": "Reno, NV",
+      "url": "https://www.impactscoring.net/match/view?id=12463"
+    },
+    {
       "id": "prs-11949",
       "name": "October Monthly PRS - Fossil Pointe",
       "startDate": "2027-10-24",
@@ -6578,6 +6650,18 @@
       "location": "1195 Tn state hwy 111",
       "cityState": "Spencer, TN",
       "url": "https://www.impactscoring.net/match/view?id=11714"
+    },
+    {
+      "id": "prs-12470",
+      "name": "NFA Reno Precision Rifle -November 2027",
+      "startDate": "2027-11-27",
+      "endDate": "2027-11-28",
+      "region": "Southwest",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "21555 Pyramid Way",
+      "cityState": "Reno, NV",
+      "url": "https://www.impactscoring.net/match/view?id=12470"
     },
     {
       "id": "prs-11950",
