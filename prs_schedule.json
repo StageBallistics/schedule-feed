@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-29T11:37:33Z",
+  "updatedAtUtc": "2026-12-30T11:32:04Z",
   "source": "precisionrifleseries.com",
   "matches": [
     {
@@ -604,6 +604,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12416"
     },
     {
+      "id": "prs-12494",
+      "name": "Yinz Shoot Rimfire?",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "920 King Road",
+      "cityState": "Bulger, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12494"
+    },
+    {
       "id": "prs-11686",
       "name": "MPA-GA January PRS  Regional Match",
       "startDate": "2027-01-30",
@@ -784,8 +796,8 @@
       "url": "https://www.impactscoring.net/match/view?id=10631"
     },
     {
-      "id": "prs-11951",
-      "name": "Gunline Shooting PRS 1 Day",
+      "id": "prs-12479",
+      "name": "Gunline Shooting One Day PRS 2/6/27",
       "startDate": "2027-02-06",
       "endDate": "2027-02-06",
       "region": "Southeast",
@@ -793,7 +805,7 @@
       "tier": "Regional",
       "location": "895 Greenwood Chapel Road",
       "cityState": "Carthage, MS",
-      "url": "https://www.impactscoring.net/match/view?id=11951"
+      "url": "https://www.impactscoring.net/match/view?id=12479"
     },
     {
       "id": "prs-11468",
@@ -3616,6 +3628,18 @@
       "url": "https://www.impactscoring.net/match/view?id=12113"
     },
     {
+      "id": "prs-12495",
+      "name": "Mayhem in the Burgh",
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "920 King Road",
+      "cityState": "Bulger, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12495"
+    },
+    {
       "id": "prs-10721",
       "name": "HLOA Spring PRS Regional Centerfire",
       "startDate": "2027-05-29",
@@ -5030,6 +5054,18 @@
       "location": "49899 County Highway 54",
       "cityState": "New York mills, MN",
       "url": "https://www.impactscoring.net/match/view?id=11983"
+    },
+    {
+      "id": "prs-12497",
+      "name": "Three Rivers Rimfire Rumble",
+      "startDate": "2027-07-31",
+      "endDate": "2027-07-31",
+      "region": "Northeast",
+      "series": "Rimfire",
+      "tier": "Regional",
+      "location": "920 King Road",
+      "cityState": "Bulger, PA",
+      "url": "https://www.impactscoring.net/match/view?id=12497"
     },
     {
       "id": "prs-11544",
