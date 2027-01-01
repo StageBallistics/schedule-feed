@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-31T11:36:46Z",
+  "updatedAtUtc": "2027-01-01T11:35:31Z",
   "source": "precisionrifleseries.com",
   "matches": [
     {
@@ -434,18 +434,6 @@
       "location": "2125 CR 388",
       "cityState": "Cleveland, TX",
       "url": "https://www.impactscoring.net/match/view?id=12456"
-    },
-    {
-      "id": "prs-12506",
-      "name": "1. Innanhús mót Digranes",
-      "startDate": "2027-01-17",
-      "endDate": "2027-01-17",
-      "region": "International",
-      "series": "Rimfire",
-      "tier": "Regional",
-      "location": "Skálaheiði",
-      "cityState": "Kópavogur, Höfuðborgarsvæðið, Iceland",
-      "url": "https://www.impactscoring.net/match/view?id=12506"
     },
     {
       "id": "prs-12068",
@@ -1636,18 +1624,6 @@
       "url": "https://www.impactscoring.net/match/view?id=11678"
     },
     {
-      "id": "prs-11922",
-      "name": "BSR PRS center fire match.march",
-      "startDate": "2027-03-13",
-      "endDate": "2027-03-13",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "20994 oswalt road",
-      "cityState": "overbrook, OK",
-      "url": "https://www.impactscoring.net/match/view?id=11922"
-    },
-    {
       "id": "prs-11841",
       "name": "Freestone PRS Regional",
       "startDate": "2027-03-13",
@@ -1720,7 +1696,7 @@
       "url": "https://www.impactscoring.net/match/view?id=12271"
     },
     {
-      "id": "prs-11519",
+      "id": "prs-12521",
       "name": "2027 MDT Barrel Burner at The Lead Farm",
       "startDate": "2027-03-13",
       "endDate": "2027-03-14",
@@ -1729,7 +1705,7 @@
       "tier": "Pro",
       "location": "34006 Gwinn Road",
       "cityState": "Prosser, WA",
-      "url": "https://www.impactscoring.net/match/view?id=11519"
+      "url": "https://www.impactscoring.net/match/view?id=12521"
     },
     {
       "id": "prs-11109",
@@ -1778,18 +1754,6 @@
       "location": "10965 N 2290 Rd",
       "cityState": "Clinton, OK",
       "url": "https://www.impactscoring.net/match/view?id=11121"
-    },
-    {
-      "id": "prs-11827",
-      "name": "Gravestone PRS Centerfire Match- March 20, 2027",
-      "startDate": "2027-03-20",
-      "endDate": "2027-03-20",
-      "region": "Central",
-      "series": "Centerfire",
-      "tier": "Regional",
-      "location": "5201 Cougar Road",
-      "cityState": "Lipan, TX",
-      "url": "https://www.impactscoring.net/match/view?id=11827"
     },
     {
       "id": "prs-11890",
@@ -2954,6 +2918,18 @@
       "location": "6205 Harper Rd",
       "cityState": "Little Rock, AR",
       "url": "https://www.impactscoring.net/match/view?id=11245"
+    },
+    {
+      "id": "prs-11360",
+      "name": "Walker County Precision (WCP) PRS Qualifier Centerfire Match (May 1)",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "region": "Central",
+      "series": "Centerfire",
+      "tier": "Regional",
+      "location": "54 Scales Ranch Rd",
+      "cityState": "Huntsville, TX",
+      "url": "https://www.impactscoring.net/match/view?id=11360"
     },
     {
       "id": "prs-12462",
@@ -5045,7 +5021,7 @@
     },
     {
       "id": "prs-12422",
-      "name": "2027 PRS Rimfire match #8 @ STP",
+      "name": "2027 PRS Rimfire Qualifier match @ STP",
       "startDate": "2027-07-24",
       "endDate": "2027-07-24",
       "region": "Northeast",
